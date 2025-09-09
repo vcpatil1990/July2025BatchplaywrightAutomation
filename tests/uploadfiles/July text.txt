@@ -1,0 +1,143 @@
+
+array elements read------> for_ _ _of
+
+objects keys/values------>for_ _ _ in
+
+Working String ---->for_ _ _of
+
+get Array index ------->for_ _ _ in
+
+
+
+
+
+
+
+
+String -->it is a sequence of characters which represents text
+
+let str1="I am from pune";
+let str2='I am from Mumbai';
+let str3 ='Heloo';
+
+
+
+length()--------->return string length
+
+toUpperCase()------> uppercase char.
+
+toLowerCase()------->lowercase char.
+
+charAt(index)----->char.index
+
+includes("text")---->presence of text
+
+slice(start, end)  ---->extracts part of string
+
+replace(old,new)----->replace substring
+
+trim()   remove white spaces
+
+split(" -") splits into array
+
+
+
+
+
+
+
+
+1)Annotations 
+2)Assertions
+3)Built in Locators
+4)Grouping
+5)Tagging
+6)Fill,click
+7)DropDown(Simple,dynamic,multiselectable dropdown)
+8)Playwright HOOKS
+9)Keyboard actions
+10)Mousehover actions
+11)Double click
+12)right click 
+13)Alert Box
+
+
+
+
+
+
+
+
+
+
+
+
+Xpath -Address of element
+
+
+
+//input[@value='Google Search' and @data-ved='0ahUKEwj05oOri5ePAxXcs1YBHcD9A7QQ4dUDCCA']
+
+//input[@value='Google Search']//parent::center//parent::div[@class='FPdoLc lJ9FBc']
+
+//input[@value='Google Search']//ancestor::div[@class='FPdoLc lJ9FBc']
+
+
+
+//div[@class='FPdoLc lJ9FBc']//input[@class='RNmpXc']
+
+//div[@class='FPdoLc lJ9FBc']//input[@class='gNO89b']//following-sibling::input
+
+
+
+//div[@class='FPdoLc lJ9FBc']//input[@class='RNmpXc']//preceding-sibling::input
+
+//strong[text()='Algeria']//parent::td//following-sibling::td[text()='Algerian Dinar']
+
+
+
+https://practicetestautomation.com/practice-test-login/
+
+
+
+
+
+
+
+https://gotranscript.com/text-compare
+
+https://testautomationpractice.blogspot.com/
+
+https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+
+
+https://automationtesting.co.uk/fileupload.html
+https://davidwalsh.name/demo/multiple-file-upload.php
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

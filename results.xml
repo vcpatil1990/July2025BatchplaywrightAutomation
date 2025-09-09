@@ -1,0 +1,10 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="3.116782">
+<testsuite name="API.spec.js" timestamp="2025-09-08T15:52:18.813Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.933" errors="0">
+<testcase name="Get Data [Get]" classname="API.spec.js" time="1.933">
+<system-out>
+<![CDATA[{ id: [32m'2'[39m, name: [32m'Apple iPhone 12 Mini, 256GB, Blue'[39m, data: [1mnull[22m }
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
